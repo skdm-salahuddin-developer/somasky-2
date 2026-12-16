@@ -1,6 +1,11 @@
-import Link from "next/link";
+"use client";
+
+import { useState } from "react";
+import { SessionBookingModal, ALL_SKY_SESSIONS } from "@/src/components/SessionBookingModal";
 
 export function ConceptSection() {
+  const [bookingOpen, setBookingOpen] = useState(false);
+
   return (
     <section id="concept" className="relative z-10 py-24 px-6 bg-transparent border-t border-sky-400/10">
       <div className="mx-auto max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -19,13 +24,14 @@ export function ConceptSection() {
             elegance.
           </p>
           <div className="pt-2">
-            <Link
-              href="#locations"
+            <button
+              type="button"
+              onClick={() => setBookingOpen(true)}
               className="group inline-flex items-center gap-3 rounded-full border border-white/25 bg-white/5 px-7 py-3.5 text-xs font-medium tracking-[0.2em] text-white uppercase transition-all hover:border-sky-400/70 hover:bg-sky-500/15"
             >
               <span>BOOK EXPERIENCE</span>
               <span className="text-sky-400 transition-transform group-hover:translate-x-1">→</span>
-            </Link>
+            </button>
           </div>
         </div>
 
@@ -47,6 +53,15 @@ export function ConceptSection() {
           </div>
         </div>
       </div>
+      {bookingOpen && (
+        <SessionBookingModal
+          session={ALL_SKY_SESSIONS[0]}
+          bookedDates={[]}
+          onConfirmDate={() => {}}
+          onClose={() => setBookingOpen(false)}
+          allowSlotSelection
+        />
+      )}
     </section>
   );
 }
