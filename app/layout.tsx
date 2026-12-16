@@ -9,9 +9,13 @@ const jost = Jost({
 });
 
 export const metadata: Metadata = {
-  title: "Dinner in the Sky – Gourmet Dining 50 Metres Above the City",
+  title: "SomaSky – Gourmet Dining 160 Feet Above the City",
   description:
-    "Dinner in the Sky lifts you 50 meters above the everyday. Enjoy a gourmet menu prepared by our chef right before your eyes.",
+    "SomaSky lifts you 160 feet above the everyday. Enjoy a gourmet menu prepared by our chef right before your eyes.",
+  icons: {
+    icon: "/images/somasky-logo.png",
+    apple: "/images/somasky-logo.png",
+  },
 };
 
 export default function RootLayout({
