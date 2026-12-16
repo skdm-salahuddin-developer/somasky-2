@@ -39,17 +39,10 @@ export function ConceptSection() {
         <div className="lg:col-span-6">
           <div className="group relative overflow-hidden border border-white/10 bg-[#0b1220] shadow-[0_0_55px_rgba(46,163,242,0.22)]">
             <img
-              src="https://www.dinnerinthesky.com/manus-storage/waterloo_c3eee3e9.jpg"
-              alt="Dinner in the Sky Waterloo, Belgium"
-              className="h-[380px] sm:h-[440px] w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src="/images/concept-sky.jpg"
+              alt="SomaSky dining experience"
+              className="h-[380px] sm:h-[440px] w-full object-cover object-top origin-top scale-[1.22] transition-transform duration-700 group-hover:scale-[1.26]"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
-            <div className="absolute bottom-6 left-6 right-6">
-              <span className="block text-[10px] font-semibold tracking-[0.28em] text-sky-400 uppercase mb-1">
-                LOCATION
-              </span>
-              <p className="text-xl font-light text-white">Waterloo, Belgium</p>
-            </div>
           </div>
         </div>
       </div>
