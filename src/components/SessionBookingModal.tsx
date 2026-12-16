@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { createPortal } from "react-dom";
 
 export interface SkySession {
   id: string;
@@ -59,8 +60,10 @@ export function SessionBookingModal({
   const [selectedSession, setSelectedSession] = useState<SkySession>(initialSession);
   const session = selectedSession;
   const [sharedBookedDates, setSharedBookedDates] = useState<string[]>([]);
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
+    setMounted(true);
     const syncDates = () => {
       try {
         const stored = JSON.parse(localStorage.getItem("somasky_booked_dates") || "[]");
@@ -182,8 +185,10 @@ export function SessionBookingModal({
     }
   };
 
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 overflow-y-auto">
+  if (!mounted) return null;
+
+  return createPortal(
+    <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 overflow-y-auto">
       <div className="relative w-full max-w-2xl border border-sky-400/30 bg-[#0b131e] p-6 sm:p-8 shadow-[0_0_60px_rgba(46,163,242,0.25)] my-auto max-h-[92vh] overflow-y-auto">
         {/* Header */}
         <div className="flex items-start justify-between gap-4 pb-5 border-b border-white/10">
@@ -431,6 +436,7 @@ export function SessionBookingModal({
           </form>
         )}
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
