@@ -51,23 +51,34 @@ export function Navbar() {
         }`}
     >
       <div className="mx-auto flex max-w-[1380px] items-center justify-between px-5 lg:px-10">
-        {/* Left: Cloud Logo */}
-        <Link href="/" className="flex items-center shrink-0">
+        {/* Left: Brand Logos */}
+        <Link href="/" className="flex items-center gap-1 shrink-0">
           <img
             src="/images/somasky-logo.png"
             alt="SomaSky"
-            className="h-10 w-auto object-contain"
+            className="h-8 sm:h-9 xl:h-10 w-auto object-contain"
           />
+          <span className="h-6 sm:h-7 w-px bg-white/20 shrink-0" aria-hidden="true" />
+          <div className="flex flex-col items-start justify-center leading-none">
+            <span className="text-[7px] sm:text-[8px] font-semibold tracking-[0.2em] text-white/65 uppercase mb-0.5">
+              POWERED BY
+            </span>
+            <img
+              src="/zonker.PNG"
+              alt="Zonkers Adventure Park"
+              className="h-5 sm:h-6 xl:h-7 w-auto object-contain"
+            />
+          </div>
         </Link>
 
         {/* Center: Nav Links */}
-        <nav className="hidden lg:flex items-center gap-7">
+        <nav className="hidden lg:flex items-center gap-4 xl:gap-7">
           {/* ACTIVITIES Dropdown */}
           <div className="relative" ref={dropdownRef}>
             <button
               type="button"
               onClick={() => setActivitiesOpen((prev) => !prev)}
-              className="flex items-center gap-1.5 text-[12px] font-medium tracking-[0.18em] text-white/85 hover:text-white transition-colors"
+              className="flex items-center gap-1.5 text-[11px] xl:text-[12px] font-medium tracking-[0.14em] xl:tracking-[0.18em] text-white/85 hover:text-white transition-colors"
             >
               <span>ACTIVITIES</span>
               <svg
@@ -105,7 +116,7 @@ export function Navbar() {
             <Link
               key={item.label}
               href={item.href}
-              className="text-[12px] font-medium tracking-[0.18em] text-white/80 hover:text-white transition-colors"
+              className="text-[11px] xl:text-[12px] font-medium tracking-[0.14em] xl:tracking-[0.18em] text-white/80 hover:text-white transition-colors"
             >
               {item.label}
             </Link>

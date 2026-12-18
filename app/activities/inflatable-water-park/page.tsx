@@ -75,7 +75,7 @@ export default function InflatableWaterParkPage() {
                   <p className="text-xs text-white/55 mt-1">10:00 AM – 6:00 PM · Full Day</p>
                 </div>
                 <div className="text-right">
-                  <div className="text-xl font-semibold text-[#2ea3f2]">₹599/-</div>
+                  <div className="text-xl font-semibold text-[#2ea3f2]">₹699/-</div>
                 </div>
               </div>
 

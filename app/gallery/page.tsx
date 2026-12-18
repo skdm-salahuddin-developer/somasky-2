@@ -17,7 +17,7 @@ const GALLERY_ITEMS = [
   {
     src: "/images/gallery/gallery-1.jpg",
     category: "Bungee Jumping",
-    alt: "100 ft Bungee Jump over vineyards at sunset",
+    alt: "150 ft Bungee Jump over vineyards at sunset",
   },
   {
     src: "/images/gallery/gallery-2.jpg",

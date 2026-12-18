@@ -24,11 +24,24 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-white/10">
           {/* Brand (keeping existing cloud logo) */}
           <div className="md:col-span-4 space-y-4">
-            <img
-              src="/images/somasky-logo.png"
-              alt="SomaSky"
-              className="h-11 w-auto object-contain"
-            />
+            <div className="flex flex-wrap items-center gap-1.5">
+              <img
+                src="/images/somasky-logo.png"
+                alt="SomaSky"
+                className="h-11 w-auto object-contain"
+              />
+              <span className="h-8 w-px bg-white/15" aria-hidden="true" />
+              <div className="flex flex-col items-start justify-center leading-none">
+                <span className="text-[9px] font-semibold tracking-[0.22em] text-white/55 uppercase mb-1">
+                  POWERED BY
+                </span>
+                <img
+                  src="/zonker.PNG"
+                  alt="Zonkers Adventure Park"
+                  className="h-7 w-auto object-contain"
+                />
+              </div>
+            </div>
             <p className="text-sm text-white/60 leading-relaxed max-w-xs">
               Suspended sky dining, curated menus, and unforgettable sunset views.
             </p>
@@ -84,13 +97,13 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-2.5">
                 <span className="text-[#2ea3f2]">📞</span>
-                <a href="tel:+919823012345" className="hover:text-[#2ea3f2] transition-colors">
-                  +91 98230 12345
+                <a href="tel:+919168782828" className="hover:text-[#2ea3f2] transition-colors">
+                  +91 91687 82828
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
                 <span className="text-[#2ea3f2]">🕒</span>
-                <span>Daily · 12:30 PM – 11:00 PM</span>
+                <span>Daily · 11:00 AM – 10:00 PM</span>
               </div>
             </div>
           </div>

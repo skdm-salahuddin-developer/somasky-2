@@ -94,7 +94,12 @@ export default function ContactPage() {
               <p className="text-sm text-white/60">
                 Soma Vine Village, Gangapur Dam, Nashik, Maharashtra 422222
               </p>
-              <p className="text-sm text-white/60">+91 98230 12345 · Daily · 12:30 PM – 11:30 PM</p>
+              <p className="text-sm text-white/60">
+                <a href="tel:+919168782828" className="hover:text-[#2ea3f2] transition-colors">
+                  +91 91687 82828
+                </a>{" "}
+                · Daily · 11:00 AM – 10:00 PM
+              </p>
             </div>
             <a
               href="https://maps.google.com/?q=Soma+Vine+Village+Nashik"

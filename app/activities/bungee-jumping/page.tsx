@@ -5,7 +5,7 @@ import { Footer } from "@/src/components/Footer";
 
 const FEATURES = [
   {
-    title: "100 ft Freefall",
+    title: "150 ft Freefall",
     desc: "Leap from our custom-engineered platform overlooking lush vineyard views and the serene backwaters of Gangapur Dam.",
   },
   {

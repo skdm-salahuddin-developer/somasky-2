@@ -32,7 +32,7 @@ const MOMENTS = [
     span: "lg:col-span-2",
   },
   {
-    title: "100 ft Bungee Jump",
+    title: "150 ft Bungee Jump",
     image: "https://www.dinnerinthesky.com/manus-storage/DITS_food-23Large_57506bd6.jpeg",
     span: "",
   },
