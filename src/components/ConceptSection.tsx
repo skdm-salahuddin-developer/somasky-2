@@ -19,8 +19,8 @@ export function ConceptSection() {
             <span className="text-white/75">you did something for the first time?</span>
           </h2>
           <p className="text-base text-white/65 leading-relaxed max-w-lg">
-            Dinner in the Sky lifts you 50 meters above the everyday. Enjoy a gourmet menu
-            prepared by our chef right before your eyes – an experience between adrenaline and
+            SomaSky lifts you 100 feet above the everyday. Enjoy a gourmet menu
+            prepared by our chef – an experience between adrenaline and
             elegance.
           </p>
           <div className="pt-2">
@@ -50,7 +50,7 @@ export function ConceptSection() {
         <SessionBookingModal
           session={ALL_SKY_SESSIONS[0]}
           bookedDates={[]}
-          onConfirmDate={() => {}}
+          onConfirmDate={() => { }}
           onClose={() => setBookingOpen(false)}
           allowSlotSelection
         />

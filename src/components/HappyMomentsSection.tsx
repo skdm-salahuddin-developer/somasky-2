@@ -3,47 +3,47 @@ import Link from "next/link";
 const MOMENTS = [
   {
     title: "Golden hour group toast",
-    image: "https://www.dinnerinthesky.com/manus-storage/Beirut_2_sunset_91c05690.jpeg",
+    image: "/images/gallery/gallery-13.jpg",
     span: "lg:col-span-2 lg:row-span-2",
   },
   {
     title: "Selfies 100 feet up",
-    image: "https://www.dinnerinthesky.com/manus-storage/waterloo_c3eee3e9.jpg",
+    image: "/images/gallery/gallery-12.jpg",
     span: "",
   },
   {
     title: "Couples dining above the coast",
-    image: "https://www.dinnerinthesky.com/manus-storage/food3_1508e6f6.jpg",
+    image: "/images/packages/pkg-4.jpg",
     span: "lg:row-span-2",
   },
   {
     title: "Birthday sparklers in the sky",
-    image: "https://www.dinnerinthesky.com/manus-storage/DITS_food-10Large_7849ad10.jpeg",
+    image: "/images/packages/pkg-3.jpg",
     span: "",
   },
   {
     title: "Private & corporate sky tables",
-    image: "https://www.dinnerinthesky.com/manus-storage/alden_f659d0a2.jpg",
+    image: "/images/packages/pkg-2.jpg",
     span: "lg:col-span-2",
   },
   {
-    title: "Panoramic coastal dinner",
-    image: "https://www.dinnerinthesky.com/manus-storage/mallorca_008114f1.jpg",
+    title: "Panoramic Gangapur Dam view dinner",
+    image: "/images/activities/sky-dinner.jpg",
     span: "lg:col-span-2",
   },
   {
-    title: "150 ft Bungee Jump",
-    image: "https://www.dinnerinthesky.com/manus-storage/DITS_food-23Large_57506bd6.jpeg",
+    title: "160 ft Bungee Jump",
+    image: "/images/activities/bungee-jumping.jpg",
     span: "",
   },
   {
-    title: "Reverse Bungee Catapult",
-    image: "https://www.dinnerinthesky.com/manus-storage/food30_2975a56e.jpg",
+    title: "Reverse Bungee",
+    image: "/images/activities/reverse-bungee.jpg",
     span: "",
   },
   {
     title: "Giant Inflatable Water Park",
-    image: "https://www.dinnerinthesky.com/manus-storage/brussels_1bde0cd9.jpg",
+    image: "/images/activities/inflatable-water-park.jpg",
     span: "lg:col-span-2",
   },
 ];

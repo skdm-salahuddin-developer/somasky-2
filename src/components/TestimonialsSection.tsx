@@ -69,32 +69,6 @@ export function TestimonialsSection() {
           </div>
         </div>
 
-        {/* In Numbers */}
-        <div>
-          <div className="text-center space-y-2 mb-10">
-            <span className="inline-block text-[11px] font-semibold tracking-[0.32em] text-sky-400 uppercase">
-              IN NUMBERS
-            </span>
-            <h3 className="text-2xl sm:text-3xl font-semibold text-white">
-              Dinner in the Sky Worldwide
-            </h3>
-          </div>
-
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-5">
-            {STATS.map((stat) => (
-              <div
-                key={stat.label}
-                className="border border-white/10 bg-[#0d1726]/55 py-8 px-6 text-center"
-              >
-                <div className="text-3xl sm:text-4xl font-semibold text-[#2ea3f2] mb-2">
-                  {stat.value}
-                </div>
-                <div className="text-sm font-medium text-white">{stat.label}</div>
-                <div className="text-xs text-white/45 mt-0.5">{stat.sub}</div>
-              </div>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );

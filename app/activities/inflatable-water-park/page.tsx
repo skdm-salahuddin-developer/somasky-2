@@ -59,7 +59,7 @@ export default function InflatableWaterParkPage() {
               <img
                 src="/images/activities/inflatable-water-park.jpg"
                 alt="Inflatable Water Park at Soma Sky"
-                className="h-[340px] w-full object-cover"
+                className="w-full h-auto block"
               />
             </div>
 
@@ -72,10 +72,11 @@ export default function InflatableWaterParkPage() {
               <div className="flex items-center justify-between border border-white/10 bg-[#0d1726]/70 p-6">
                 <div>
                   <h3 className="text-base font-medium text-white">Water Park Entry (Ages 6+)</h3>
-                  <p className="text-xs text-white/55 mt-1">10:00 AM – 6:00 PM · Full Day</p>
+                  <p className="text-xs text-white/55 mt-1">11:00 AM – 8:00 PM · 60 mins</p>
                 </div>
                 <div className="text-right">
                   <div className="text-xl font-semibold text-[#2ea3f2]">₹699/-</div>
+                  <div className="text-[11px] text-white/50">+ taxes</div>
                 </div>
               </div>
 
@@ -83,7 +84,7 @@ export default function InflatableWaterParkPage() {
                 href="/contact"
                 className="sky-btn-glow inline-flex items-center gap-2 bg-gradient-to-r from-[#2896e8] to-[#38bdf8] px-7 py-3.5 text-xs font-semibold tracking-[0.18em] text-white uppercase hover:brightness-110"
               >
-                <span>BOOK WATER PARK</span>
+                <span>BOOK YOUR SLOT</span>
                 <span>→</span>
               </Link>
             </div>

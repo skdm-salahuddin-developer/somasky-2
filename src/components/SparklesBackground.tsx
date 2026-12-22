@@ -84,12 +84,11 @@ export function SparklesBackground() {
           style={{
             transform: `translate3d(${pos.x}px, ${pos.y}px, 0)`,
           }}
-          className="fixed top-0 left-0 z-50 pointer-events-none -translate-x-1/2 -translate-y-1/2 hidden md:flex items-center justify-center"
+          className="fixed top-0 left-0 z-100pointer-events-none -translate-x-1/2 -translate-y-1/2 hidden md:flex items-center justify-center"
         >
           <span
-            className={`rounded-full border border-sky-400/30 flex items-center justify-center transition-all duration-200 ${
-              pos.expanded ? "h-11 w-11 border-sky-400/50" : "h-7 w-7"
-            }`}
+            className={`rounded-full border border-sky-400/30 flex items-center justify-center transition-all duration-200 ${pos.expanded ? "h-11 w-11 border-sky-400/50" : "h-7 w-7"
+              }`}
           >
             <span className="h-1.5 w-1.5 rounded-full bg-[#2ea3f2] shadow-[0_0_4px_rgba(46,163,242,0.45)]" />
           </span>

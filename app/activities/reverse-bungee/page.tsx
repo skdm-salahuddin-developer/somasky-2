@@ -35,7 +35,7 @@ export default function ReverseBungeePage() {
               Launch straight <span className="text-[#2ea3f2]">into the sky.</span>
             </h1>
             <p className="text-sm sm:text-base text-white/65 leading-relaxed">
-              Strap into our twin-tower slingshot capsule and rocket 100 feet above the valley.
+              Strap into our slingshot capsule and rocket 100 feet above the valley.
             </p>
           </div>
 
@@ -77,6 +77,7 @@ export default function ReverseBungeePage() {
                 </div>
                 <div className="text-right">
                   <div className="text-xl font-semibold text-[#2ea3f2]">₹1,499/-</div>
+                  <div className="text-[11px] text-white/50">+ taxes</div>
                 </div>
               </div>
 

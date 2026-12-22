@@ -36,7 +36,7 @@ export function GiftBanner() {
                 </h2>
                 <p className="text-xs sm:text-sm text-white/60 leading-relaxed">
                   The Dinner in the Sky gift card – the perfect present for unforgettable moments
-                  50 metres up.
+                  100metres up.
                 </p>
               </div>
             </div>

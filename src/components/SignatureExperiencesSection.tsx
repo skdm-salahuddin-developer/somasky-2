@@ -12,11 +12,11 @@ const EXPERIENCES = [
     image: "/images/activities/sky-dinner.jpg",
   },
   {
-    eyebrow: "02 · 150 FT FREEFALL",
+    eyebrow: "02 · 150FT FREEFALL",
     title: "Bungee Jumping",
     price: "₹1,999",
-    desc: "Take the ultimate 150-foot freefall leap from our custom platform overlooking lush vineyard views and Gangapur Dam backwaters.",
-    tags: ["150 ft Leap", "International Safety", "All-Day Slots"],
+    desc: "Take the ultimate 150-ft freefall leap from our custom platform overlooking lush vineyard views and Gangapur Dam backwaters.",
+    tags: ["150ft Leap", "International Safety", "All-Day Slots"],
     cta: "EXPLORE BUNGEE JUMPING",
     href: "/activities/bungee-jumping",
     image: "/images/activities/bungee-jumping.jpg",
@@ -25,7 +25,7 @@ const EXPERIENCES = [
     eyebrow: "03 · 100 FT SKYWARD CATAPULT",
     title: "Reverse Bungee",
     price: "₹1,499",
-    desc: "Rocket 100 feet skyward inside our twin-tower slingshot capsule with a friend above Soma's scenic valley.",
+    desc: "Rocket 100 feet skyward inside our slingshot capsule with a friend above Soma's scenic valley.",
     tags: ["100 ft Launch", "Dual-Rider Capsule", "All-Day Slots"],
     cta: "EXPLORE REVERSE BUNGEE",
     href: "/activities/reverse-bungee",
@@ -34,9 +34,9 @@ const EXPERIENCES = [
   {
     eyebrow: "04 · ALL-DAY FAMILY SPLASH",
     title: "Inflatable Water Park",
-    price: "₹599",
+    price: "₹699",
     desc: "Splash, slide, and conquer giant floating obstacle courses and multi-lane water slides for ages 6 and above.",
-    tags: ["10 AM – 6 PM", "Ages 6 & Above", "Lifeguard Supervised"],
+    tags: ["11 AM – 8 PM", "60 Min Session", "Lifeguard Supervised"],
     cta: "EXPLORE WATER PARK",
     href: "/activities/inflatable-water-park",
     image: "/images/activities/inflatable-water-park.jpg",
@@ -49,14 +49,14 @@ export function SignatureExperiencesSection() {
       <div className="mx-auto max-w-[1380px] space-y-12">
         <div className="text-center max-w-2xl mx-auto space-y-3">
           <span className="inline-block text-[11px] font-semibold tracking-[0.32em] text-sky-400 uppercase">
-            SOMA VINE VILLAGE · SIGNATURE EXPERIENCES
+            SOMA SKY · SIGNATURE EXPERIENCES
           </span>
           <h2 className="text-3xl sm:text-4xl font-semibold text-white">
             Unforgettable Moments,{" "}
             <span className="text-[#2ea3f2]">Suspended in Pure Magic</span>
           </h2>
           <p className="text-sm sm:text-base text-white/60 leading-relaxed">
-            From suspended fine dining to adrenaline-pumping leaps over the vineyards and Gangapur
+            From suspended to adrenaline-pumping leaps over the vineyards and Gangapur
             Dam backwaters.
           </p>
         </div>
@@ -67,13 +67,13 @@ export function SignatureExperiencesSection() {
               key={exp.title}
               className="group relative overflow-hidden border border-white/10 bg-[#0d1726]/75 transition-all hover:border-sky-400/50"
             >
-              <div className="relative h-64 overflow-hidden">
+              <div className="relative h-80 sm:h-96 overflow-hidden">
                 <img
                   src={exp.image}
                   alt={exp.title}
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0d1726] via-[#0d1726]/40 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0d1726] via-[#0d1726]/20 to-transparent" />
               </div>
 
               <div className="p-7 space-y-4">
@@ -82,7 +82,7 @@ export function SignatureExperiencesSection() {
                     {exp.eyebrow}
                   </span>
                   <span className="border border-sky-400/35 bg-sky-500/15 px-3 py-1 text-xs font-semibold text-sky-300">
-                    {exp.price}
+                    {exp.price} + taxes
                   </span>
                 </div>
 

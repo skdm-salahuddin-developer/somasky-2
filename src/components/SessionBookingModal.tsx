@@ -37,11 +37,11 @@ const MENU_BY_CATEGORY: Record<
 const UNAVAILABLE_DAYS = new Set([4, 9, 14, 19, 24, 28]);
 
 export const ALL_SKY_SESSIONS: SkySession[] = [
-  { id: "Session 1", name: "Lunch", category: "Lunch", time: "12:00 PM – 1:00 PM", price: "₹2,499/-", meta: "1 Hour · 3-Course" },
-  { id: "Session 2", name: "High Tea 1", category: "High Tea", time: "4:30 PM – 5:30 PM", price: "₹1,999/-", meta: "1 Hour · 3-Course Snack" },
-  { id: "Session 3", name: "Golden Hour High Tea", category: "High Tea", time: "6:00 PM – 7:00 PM", price: "₹2,499/-", meta: "1 Hour · Golden Hour 3-Course" },
-  { id: "Session 4", name: "Dinner 1", category: "Dinner", time: "7:30 PM – 8:30 PM", price: "₹2,499/-", meta: "1 Hour · Sunset 3-Course" },
-  { id: "Session 5", name: "Dinner 2", category: "Dinner", time: "9:00 PM – 10:00 PM", price: "₹2,499/-", meta: "1 Hour · 3-Course" },
+  { id: "Session 1", name: "Lunch", category: "Lunch", time: "2:00 PM – 3:00 PM", price: "₹2,499/-", meta: "45 Mins · 3-Course" },
+  { id: "Session 2", name: "High Tea 1", category: "High Tea", time: "4:00 PM – 5:00 PM", price: "₹1,999/-", meta: "45 Mins · 3-Course Snack" },
+  { id: "Session 3", name: "Golden Hour High Tea", category: "High Tea", time: "5:30 PM – 6:30 PM", price: "₹2,499/-", meta: "45 Mins · Golden Hour 3-Course" },
+  { id: "Session 4", name: "Dinner 1", category: "Dinner", time: "7:30 PM – 8:30 PM", price: "₹2,499/-", meta: "45 Mins · Sunset 3-Course" },
+  { id: "Session 5", name: "Dinner 2", category: "Dinner", time: "9:00 PM – 10:00 PM", price: "₹2,499/-", meta: "45 Mins · 3-Course" },
 ];
 
 export function SessionBookingModal({

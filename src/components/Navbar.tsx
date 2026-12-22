@@ -45,30 +45,19 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
-        ? "bg-[#04070d]/90 backdrop-blur-md border-b border-white/10 py-3"
-        : "bg-gradient-to-b from-black/75 via-black/35 to-transparent py-5"
+      className={`fixed top-0 left-0 right-0 z-[60] py-4 transition-colors duration-300 ${scrolled
+        ? "bg-[#04070d]/90 backdrop-blur-md border-b border-white/10"
+        : "bg-gradient-to-b from-black/75 via-black/35 to-transparent"
         }`}
     >
       <div className="mx-auto flex max-w-[1380px] items-center justify-between px-5 lg:px-10">
-        {/* Left: Brand Logos */}
-        <Link href="/" className="flex items-center gap-1 shrink-0">
+        {/* Left: Brand Logo */}
+        <Link href="/" className="flex items-center shrink-0">
           <img
             src="/images/somasky-logo.png"
             alt="SomaSky"
-            className="h-8 sm:h-9 xl:h-10 w-auto object-contain"
+            className="h-9 sm:h-10 xl:h-11 w-auto object-contain"
           />
-          <span className="h-6 sm:h-7 w-px bg-white/20 shrink-0" aria-hidden="true" />
-          <div className="flex flex-col items-start justify-center leading-none">
-            <span className="text-[7px] sm:text-[8px] font-semibold tracking-[0.2em] text-white/65 uppercase mb-0.5">
-              POWERED BY
-            </span>
-            <img
-              src="/zonker.PNG"
-              alt="Zonkers Adventure Park"
-              className="h-5 sm:h-6 xl:h-7 w-auto object-contain"
-            />
-          </div>
         </Link>
 
         {/* Center: Nav Links */}
@@ -94,14 +83,14 @@ export function Navbar() {
             </button>
 
             {activitiesOpen && (
-              <div className="absolute left-0 top-full mt-4 w-60 bg-white p-3 shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
-                <ul className="space-y-1">
+              <div className="absolute left-0 top-full mt-4 w-60 border border-sky-400/25 bg-[#0d1726]/95 backdrop-blur-md p-2 shadow-[0_20px_50px_rgba(0,0,0,0.65)]">
+                <ul className="space-y-0.5">
                   {ACTIVITIES.map((act) => (
                     <li key={act.label}>
                       <Link
                         href={act.href}
                         onClick={() => setActivitiesOpen(false)}
-                        className="block px-4 py-2.5 text-sm font-medium text-[#0b131e] hover:bg-sky-50 hover:text-[#2ea3f2] transition-colors"
+                        className="block px-4 py-2.5 text-sm font-medium text-white/85 hover:bg-sky-500/15 hover:text-[#2ea3f2] transition-colors"
                       >
                         {act.label}
                       </Link>

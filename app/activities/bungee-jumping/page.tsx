@@ -5,7 +5,7 @@ import { Footer } from "@/src/components/Footer";
 
 const FEATURES = [
   {
-    title: "150 ft Freefall",
+    title: "150ft Freefall",
     desc: "Leap from our custom-engineered platform overlooking lush vineyard views and the serene backwaters of Gangapur Dam.",
   },
   {
@@ -73,11 +73,12 @@ export default function BungeeJumpingPage() {
                 <div>
                   <h3 className="text-base font-medium text-white">Bungee Jumping Session</h3>
                   <p className="text-xs text-white/55 mt-1">
-                    10:00 AM – 6:00 PM · 20 mins (Incl. Harness &amp; Safety)
+                    11:00 AM – 2:00 PM · 20 mins (Incl. Harness &amp; Safety)
                   </p>
                 </div>
                 <div className="text-right">
                   <div className="text-xl font-semibold text-[#2ea3f2]">₹1,999/-</div>
+                  <div className="text-[11px] text-white/50">+ taxes</div>
                 </div>
               </div>
 
