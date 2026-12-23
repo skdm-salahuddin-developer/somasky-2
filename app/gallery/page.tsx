@@ -17,7 +17,7 @@ const GALLERY_ITEMS = [
   {
     src: "/images/gallery/gallery-1.jpg",
     category: "Bungee Jumping",
-    alt: "150 ft Bungee Jump over vineyards at sunset",
+    alt: "150ft Bungee Jump over vineyards at sunset",
   },
   {
     src: "/images/gallery/gallery-2.jpg",
@@ -32,10 +32,10 @@ const GALLERY_ITEMS = [
   {
     src: "/images/gallery/gallery-4.jpg",
     category: "Reverse Bungee Jumping",
-    alt: "Reverse Bungee catapult at golden hour",
+    alt: "Reverse Bungee  at golden hour",
   },
   {
-    src: "/images/gallery/gallery-5.jpg",
+    src: "/images/activities/inflatable-water-park.jpg",
     category: "Inflatable Water Park",
     alt: "Giant Inflatable Water Park aerial view",
   },

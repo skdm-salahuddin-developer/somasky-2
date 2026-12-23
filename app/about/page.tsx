@@ -93,15 +93,15 @@ export default function AboutPage() {
               <div className="grid grid-cols-3 gap-4 pt-3">
                 <div className="border border-white/10 bg-white/[0.02] p-4">
                   <div className="text-xl font-semibold text-[#2ea3f2]">2009</div>
-                  <div className="text-[11px] text-white/50 mt-0.5">Soma Vine Village est.</div>
+                  <div className="text-[11px] text-white/100mt-0.5">Soma Vine Village est.</div>
                 </div>
                 <div className="border border-white/10 bg-white/[0.02] p-4">
                   <div className="text-xl font-semibold text-[#2ea3f2]">22</div>
-                  <div className="text-[11px] text-white/50 mt-0.5">Seats per sky flight</div>
+                  <div className="text-[11px] text-white/100mt-0.5">Seats per sky flight</div>
                 </div>
                 <div className="border border-white/10 bg-white/[0.02] p-4">
                   <div className="text-xl font-semibold text-[#2ea3f2]">100 ft</div>
-                  <div className="text-[11px] text-white/50 mt-0.5">Suspension altitude</div>
+                  <div className="text-[11px] text-white/100mt-0.5">Suspension altitude</div>
                 </div>
               </div>
             </div>

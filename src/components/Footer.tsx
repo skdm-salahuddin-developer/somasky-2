@@ -28,19 +28,8 @@ export function Footer() {
               <img
                 src="/images/somasky-logo.png"
                 alt="SomaSky"
-                className="h-11 w-auto object-contain"
+                className="h-16 sm:h-20 w-auto max-w-full object-contain"
               />
-              <span className="h-8 w-px bg-white/15" aria-hidden="true" />
-              <div className="flex flex-col items-start justify-center leading-none">
-                <span className="text-[9px] font-semibold tracking-[0.22em] text-white/55 uppercase mb-1">
-                  POWERED BY
-                </span>
-                <img
-                  src="/zonker.PNG"
-                  alt="Zonkers Adventure Park"
-                  className="h-7 w-auto object-contain"
-                />
-              </div>
             </div>
             <p className="text-sm text-white/60 leading-relaxed max-w-xs">
               Suspended sky dining, curated menus, and unforgettable sunset views.

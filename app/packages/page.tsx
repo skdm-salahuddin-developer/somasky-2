@@ -63,7 +63,7 @@ export default function PackagesPage() {
             {PACKAGES.map((pkg) => (
               <div
                 key={pkg.title}
-                className="group relative flex flex-col justify-between overflow-hidden border border-white/10 bg-[#0d1726]/70 transition-all hover:border-sky-400/50 hover:shadow-[0_0_35px_rgba(46,163,242,0.16)]"
+                className="group relative flex flex-col justify-between overflow-hidden border border-white/10 bg-[#0d1726]/70 transition-all hover:border-sky-400/100hover:shadow-[0_0_35px_rgba(46,163,242,0.16)]"
               >
                 <div className="relative h-64 overflow-hidden">
                   <img

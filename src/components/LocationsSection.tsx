@@ -66,11 +66,10 @@ export function LocationsSection() {
           {filtered.map((loc) => (
             <div
               key={loc.city}
-              className={`relative flex flex-col items-center justify-center border p-6 text-center transition-all ${
-                loc.bookable
+              className={`relative flex flex-col items-center justify-center border p-6 text-center transition-all ${loc.bookable
                   ? "border-sky-400/40 bg-[#0d1929]/80 shadow-[0_0_24px_rgba(46,163,242,0.12)]"
                   : "border-white/10 bg-white/[0.02]"
-              }`}
+                }`}
             >
               {loc.bookable && (
                 <span className="absolute -top-2.5 left-1/2 -translate-x-1/2 rounded-full bg-[#2ea3f2] px-3 py-0.5 text-[9px] font-bold tracking-[0.18em] text-white uppercase">
@@ -84,13 +83,12 @@ export function LocationsSection() {
                 className="h-7 w-10 rounded object-cover border border-white/15 mb-3"
               />
               <h3
-                className={`text-base font-medium ${
-                  loc.bookable ? "text-[#2ea3f2]" : "text-white"
-                }`}
+                className={`text-base font-medium ${loc.bookable ? "text-[#2ea3f2]" : "text-white"
+                  }`}
               >
                 {loc.city}
               </h3>
-              <p className="text-xs text-white/50 mt-0.5">{loc.country}</p>
+              <p className="text-xs text-white/100mt-0.5">{loc.country}</p>
 
               {loc.bookable && (
                 <a

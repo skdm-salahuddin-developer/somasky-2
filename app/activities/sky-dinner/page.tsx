@@ -13,25 +13,25 @@ const SESSIONS = [
     id: "Session 1",
     name: "Lunch",
     category: "Lunch",
-    time: "12:00 PM – 1:00 PM",
+    time: "2:00 PM – 3:00 PM",
     price: "₹2,499/-",
-    meta: "1 Hour · 3-Course",
+    meta: "45 Mins · 3-Course",
   },
   {
     id: "Session 2",
     name: "High Tea 1",
     category: "High Tea",
-    time: "4:30 PM – 5:30 PM",
+    time: "4:00 PM – 5:00 PM",
     price: "₹1,999/-",
-    meta: "1 Hour · 3-Course Snack",
+    meta: "45 Mins · 3-Course Snack",
   },
   {
     id: "Session 3",
     name: "Golden Hour High Tea",
     category: "High Tea",
-    time: "6:00 PM – 7:00 PM",
+    time: "5:30 PM – 6:30 PM",
     price: "₹2,499/-",
-    meta: "1 Hour · Golden Hour 3-Course",
+    meta: "45 Mins · Golden Hour 3-Course",
   },
   {
     id: "Session 4",
@@ -39,7 +39,7 @@ const SESSIONS = [
     category: "Dinner",
     time: "7:30 PM – 8:30 PM",
     price: "₹2,499/-",
-    meta: "1 Hour · Sunset 3-Course",
+    meta: "45 Mins · Sunset 3-Course",
   },
   {
     id: "Session 5",
@@ -47,7 +47,7 @@ const SESSIONS = [
     category: "Dinner",
     time: "9:00 PM – 10:00 PM",
     price: "₹2,499/-",
-    meta: "1 Hour · 3-Course",
+    meta: "45 Mins · 3-Course",
   },
 ];
 
@@ -116,7 +116,9 @@ export default function SkyDinnerPage() {
 
                 <div className="flex items-center justify-between sm:justify-end gap-6">
                   <div className="text-right">
-                    <div className="text-lg font-semibold text-[#2ea3f2]">{s.price}</div>
+                    <div className="text-lg font-semibold text-[#2ea3f2]">
+                      {s.price} <span className="text-xs font-normal text-sky-300/80">+ taxes</span>
+                    </div>
                     <div className="text-[11px] text-white/45">{s.meta}</div>
                   </div>
                   <button
@@ -155,7 +157,7 @@ export default function SkyDinnerPage() {
                     <div>
                       <h3 className="text-lg font-medium text-white">{s.name}</h3>
                       <p className="text-xs text-white/55 mt-0.5">
-                        {s.category} · + 18% Tax · {s.meta}
+                        {s.price} + 18% Tax · {s.meta}
                       </p>
                     </div>
                     <span className="inline-block self-start sm:self-auto border border-sky-400/30 bg-sky-500/10 px-3.5 py-1 text-xs font-medium text-sky-300">

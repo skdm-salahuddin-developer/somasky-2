@@ -47,7 +47,7 @@ export function ExperienceSection() {
               type="button"
               onClick={prev}
               aria-label="Previous location"
-              className="absolute left-4 top-1/2 -translate-y-1/2 flex h-9 w-9 items-center justify-center rounded-full bg-black/50 border border-white/15 text-white/80 hover:text-white hover:bg-black/75 transition-colors"
+              className="absolute left-4 top-1/2 -translate-y-1/2 flex h-9 w-9 items-center justify-center rounded-full bg-black/100border border-white/15 text-white/80 hover:text-white hover:bg-black/75 transition-colors"
             >
               ‹
             </button>
@@ -55,7 +55,7 @@ export function ExperienceSection() {
               type="button"
               onClick={next}
               aria-label="Next location"
-              className="absolute right-4 top-1/2 -translate-y-1/2 flex h-9 w-9 items-center justify-center rounded-full bg-black/50 border border-white/15 text-white/80 hover:text-white hover:bg-black/75 transition-colors"
+              className="absolute right-4 top-1/2 -translate-y-1/2 flex h-9 w-9 items-center justify-center rounded-full bg-black/100border border-white/15 text-white/80 hover:text-white hover:bg-black/75 transition-colors"
             >
               ›
             </button>
@@ -75,9 +75,8 @@ export function ExperienceSection() {
                     type="button"
                     onClick={() => setActive(idx)}
                     aria-label={card.location}
-                    className={`h-0.5 w-6 rounded-full transition-colors ${
-                      idx === active ? "bg-sky-400" : "bg-white/30"
-                    }`}
+                    className={`h-0.5 w-6 rounded-full transition-colors ${idx === active ? "bg-sky-400" : "bg-white/30"
+                      }`}
                   />
                 ))}
               </div>

@@ -23,6 +23,10 @@ const FAQS = [
     q: "Can we add Wine with Glass or Photoshoot & Video to our booking?",
     a: "Yes, both Wine with Glass Addon and Photoshoot & Video packages can be added during checkout or up to 24 hours before your session.",
   },
+  {
+    q: "Can you provide any special requests & customization?",
+    a: "Yes, please contact us on +91 91687 82828 and our team will be happy to arrange your special requests and customizations.",
+  },
 ];
 
 export function FaqSection() {

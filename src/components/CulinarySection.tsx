@@ -26,7 +26,7 @@ export function CulinarySection() {
           </h2>
           <p className="text-sm sm:text-base text-white/60 leading-relaxed">
             Our chefs create an exquisite multi-course menu right before your eyes with the
-            finest seasonal ingredients – served 50 meters above the earth.
+            finest seasonal ingredients – served 100meters above the earth.
           </p>
         </div>
 
